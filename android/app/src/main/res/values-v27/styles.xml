@@ -1,0 +1,6 @@
+<resources>
+  <style name="Aurea" parent="BaseAurea">
+    <item name="android:navigationBarColor">#FCF7F5</item>
+    <item name="android:windowLightNavigationBar">true</item>
+  </style>
+</resources>

@@ -1,0 +1,12 @@
+<resources>
+  <string name="retry_editor">%1$s Tap here to try again.</string>
+  <style name="BaseAurea" parent="android:style/Theme.Material.Light.NoActionBar">
+    <item name="android:windowBackground">#FCF7F5</item>
+    <item name="android:statusBarColor">#FCF7F5</item>
+    <item name="android:navigationBarColor">#322047</item>
+    <item name="android:windowLightStatusBar">true</item>
+    <item name="android:colorAccent">#773498</item>
+    <item name="android:fontFamily">sans</item>
+  </style>
+  <style name="Aurea" parent="BaseAurea"/>
+</resources>

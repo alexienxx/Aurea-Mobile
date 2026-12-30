@@ -1,0 +1,11 @@
+* text=auto
+*.html text eol=lf
+*.swift text eol=lf
+*.java text eol=lf
+*.py text eol=lf
+*.cjs text eol=lf
+*.js text eol=lf
+*.png binary
+*.jar binary
+gradlew text eol=lf
+*.bat text eol=crlf
